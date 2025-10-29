@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Project 2 — Framing & Deception</title>
+
+  <!-- Roboto -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <header class="site-header">
+    <h1>DSC 106 Project 2 — Deceptive and Persuasive Visualization</h1>
+    <h4 class="authors">Adit Gautam · Vanshika Somani</h4>
+    <h2 class="prop">
+      Proposition: Democratic-leaning states have higher abortion rates / better access to abortion clinics.
+    </h2>
+    <p class="meta">Party data sourced from the 2020 U.S. Presidential Election</p>
+  </header>
+
+  <main class="container">
+
+    <!-- PRO -->
+    <section class="block">
+      <h2>Abortion Access: Divided by Partisan Lines?</h2>
+      <p class="meta">Source: Guttmacher Institute, 2020 state tables. Metric: rates per 1,000 women aged 15–44.</p>
+
+      <figure class="viz">
+        <img src="./images/figpro_final.png"
+             alt="Bars for each U.S. state grouped by party; y-axis shows access gap (residence minus occurrence). Horizontal lines show party means." />
+        <figcaption>
+          <p class="caption">
+            Access gap = Number of residents in the state that get an abortion − number of abortions that occurred in the state.
+            Democratic states generally have smaller or negative access gaps, while Republican states tend to show higher positive values, with party mean lines highlighting the difference.
+          </p>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- CON -->
+    <section class="block">
+      <h2>States See Parity in Abortion Access</h2>
+      <p class="meta">Source: Guttmacher Institute, 2020 state tables. Metric: rates per 1,000 women aged 15–44.</p>
+
+      <figure class="viz">
+        <img src="./images/figcon_final.png"
+             alt="Scatter plot where x is the mean of residence and occurrence rates and y is the access gap; most points cluster near zero." />
+        <figcaption>
+          <p class="caption">
+            Access gap = Number of residents in the state that get an abortion − number of abortions that occurred in the state.
+            Most states cluster near zero, suggesting broad parity in access despite some variation; party affiliation alone does not determine availability.
+          </p>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- REFLECTION -->
+    <section class="block writeup">
+      <h3>Reflection</h3>
+      <p>
+       Our design was centered around balancing persuasion with transparency. The “Pro” visualization came together more intuitively: grouping states by political party and truncating the axis created a clear visual split between Democratic and Republican states. Adding strong horizontal mean lines emphasized the difference in access gaps, making the disparity visually unavoidable. The definition of the Access Gap: residence rate minus occurrence rate, was central, but we also learned that this variable alone cannot capture every dimension of abortion access. The graph’s simplicity was effective, but we had to ensure that truncating the axis did not cross into misrepresentation; it was used only to highlight patterns already present in the data, not to fabricate trends. The scale of the axis is slightly deceptive: while the means lines showed a clear difference, the differences were still within a single digit 
+
+      <p>
+        The “Con” visualization, by contrast, was challenging precisely because neutrality is difficult to depict. We found that most designs still implied difference rather than parity. The scatterplot approach allowed us to visualize both similarity and difference simultaneously by plotting the mean of residence and occurrence rates against the access gap. Expanding the y-axis range minimized visual separation and emphasized how most states cluster near zero. This reinforced the idea that while some variation exists, the overall distribution is relatively balanced. Achieving this neutrality required restraint: no grouping, no color intensity differences, and a wide vertical scale that does not highlight differences. A potential flaw with this design is that red states tend to cluster to the left more: indicating that there are lower abortion rates in general. This could be caused by limited access, but without providing context, a reader might not be able to tell from the visual alone.
+      </p>
+
+      <p>
+        Throughout this process, “ethical visualization” came to mean presenting truth through framing rather than distortion. Acceptable persuasive choices such as color, order, and line emphasis can guide interpretation without concealing data. Misleading choices begin when scale, omission, or aggregation fundamentally changes what the data represent. Ethical design is about ensuring that any visual emphasis still aligns with reality.
+      </p>
+    </section>
+
+  </main>
+</body>
+</html>

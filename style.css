@@ -1,0 +1,103 @@
+:root {
+  --bg: #ffffff;
+  --text: #0e0f12;
+  --border: oklch(86% 0.03 230);
+  --maxw: 1000px;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+/* HEADER */
+.site-header {
+  border-bottom: 1px solid var(--border);
+  padding: 2rem 1rem 1rem;
+  text-align: center;
+}
+
+.site-header h1 {
+  margin: 0 0 0.5rem;
+  font-weight: 900;
+  letter-spacing: -0.015em;
+  font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.4rem);
+}
+
+.authors {
+  margin: 0;
+  color: var(--muted);
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.prop {
+  margin: 1rem 0 0.25rem;
+  font-weight: 600;
+  font-size: 1.15rem;
+}
+
+.meta {
+  margin: 0 0 1rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+/* CONTENT */
+.container {
+  width: min(100%, var(--maxw));
+  margin-inline: auto;
+  padding: 1rem 1.25rem 3rem;
+}
+
+.block {
+  margin: 2rem 0 3rem;
+}
+
+h2 {
+  margin: 0 0 0.5rem;
+  font-weight: 800;
+  font-size: clamp(1.3rem, 1.1rem + 1vw, 1.8rem);
+}
+
+h3 {
+  margin: 1.5rem 0 0.5rem;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.viz {
+  margin: 0.75rem 0;
+  padding: 0.5rem 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.viz img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.caption {
+  margin: 0.5rem 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.writeup p {
+  margin: 0.75rem 0;
+}
+
+@media (max-width: 600px) {
+  .container { padding: 1rem; }
+  .caption { font-size: 0.9rem; }
+  .site-header h1 { font-size: 1.6rem; }
+}
